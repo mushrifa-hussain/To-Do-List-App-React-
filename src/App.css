@@ -1,0 +1,45 @@
+.container{
+  text-align:center;
+  margin-top:40px;
+}
+
+.main-id{
+  margin-bottom:100px;
+}
+
+input{
+  padding:5px;
+}
+
+.button{
+  margin-left:10px;
+  padding:4px 10px;
+  border:none;
+  border-radius:3px;
+  color:white;
+  cursor:pointer;
+}
+
+.add{
+  background-color:rgb(49,125,49);
+}
+
+ul{
+  list-style:none;
+  padding:0;
+  margin-top:20px;
+}
+
+li{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:15px;
+  margin:10px;
+}
+
+
+.delete{
+  background-color:red;
+  margin-left:15px;
+}
